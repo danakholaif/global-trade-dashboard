@@ -1,0 +1,1 @@
+GLOBAL TRADE EXPLORER v0.3\n\nThis version requests each partner using its numeric UN Comtrade partnerCode.\n1. Stop Streamlit with Ctrl+C.\n2. Extract this ZIP.\n3. Replace app.py in your project folder with the included app.py.\n4. Run: python -m streamlit run app.py\n
